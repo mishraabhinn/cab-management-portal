@@ -1,0 +1,14 @@
+/Users/mishraabhinn/Downloads/ConverzAi/CabManagementApp/bin/Debug/net9.0/CabManagementApp
+/Users/mishraabhinn/Downloads/ConverzAi/CabManagementApp/bin/Debug/net9.0/CabManagementApp.deps.json
+/Users/mishraabhinn/Downloads/ConverzAi/CabManagementApp/bin/Debug/net9.0/CabManagementApp.runtimeconfig.json
+/Users/mishraabhinn/Downloads/ConverzAi/CabManagementApp/bin/Debug/net9.0/CabManagementApp.dll
+/Users/mishraabhinn/Downloads/ConverzAi/CabManagementApp/bin/Debug/net9.0/CabManagementApp.pdb
+/Users/mishraabhinn/Downloads/ConverzAi/CabManagementApp/obj/Debug/net9.0/CabManagementApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mishraabhinn/Downloads/ConverzAi/CabManagementApp/obj/Debug/net9.0/CabManagementApp.AssemblyInfoInputs.cache
+/Users/mishraabhinn/Downloads/ConverzAi/CabManagementApp/obj/Debug/net9.0/CabManagementApp.AssemblyInfo.cs
+/Users/mishraabhinn/Downloads/ConverzAi/CabManagementApp/obj/Debug/net9.0/CabManagementApp.csproj.CoreCompileInputs.cache
+/Users/mishraabhinn/Downloads/ConverzAi/CabManagementApp/obj/Debug/net9.0/CabManagementApp.dll
+/Users/mishraabhinn/Downloads/ConverzAi/CabManagementApp/obj/Debug/net9.0/refint/CabManagementApp.dll
+/Users/mishraabhinn/Downloads/ConverzAi/CabManagementApp/obj/Debug/net9.0/CabManagementApp.pdb
+/Users/mishraabhinn/Downloads/ConverzAi/CabManagementApp/obj/Debug/net9.0/CabManagementApp.genruntimeconfig.cache
+/Users/mishraabhinn/Downloads/ConverzAi/CabManagementApp/obj/Debug/net9.0/ref/CabManagementApp.dll
