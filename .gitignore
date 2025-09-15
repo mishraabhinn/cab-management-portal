@@ -1,0 +1,39 @@
+# .gitignore for .NET projects
+
+# Ignore build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Visual Studio Code
+.vscode/
+
+# Build outputs
+*.dll
+*.exe
+*.app
+*.log
+*.pdb
+*.cache
+*.db
+
+# Test results
+TestResults/
+
+# NuGet packages
+*.nupkg
+packages/
+
+# Others
+*.swp
+*.bak
+*.tmp
